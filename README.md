@@ -4,9 +4,8 @@ Bu proje, web tabanlı basit bir platform oyunu geliştirme ödevi için yapılm
 Oyun HTML, CSS ve JavaScript ile sıfırdan yazılmıştır. Kütüphane kullanılmamıştır.
 
 ## Özellikler
-- Mario tarzı basit platform
+- Nişan alma tarzı oyun
 - Yerçekimi
-- Zıplama
 - Sağ–sol hareket
 - Tek dosya ile çalışır
 
@@ -14,5 +13,6 @@ Oyun HTML, CSS ve JavaScript ile sıfırdan yazılmıştır. Kütüphane kullan�
 Model: ChatGPT (GPT-5.1)
 
 ## Kullanılan Prompt
-"Basit Mario tarzı HTML CSS JavaScript oyun yapmam lazım, tek dosyada çalışsın."
+Html css ve javascript kullanarak basit web tabanlı balon patlatma oyunlarının örnek kod temellerini ver.
+
 
